@@ -152425,7 +152425,7 @@
         "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15"
       },
       "27.2": {
-        "captured_at": "46284232942",
+        "captured_at": "46813386198",
         "engine": "webkit",
         "errors": [],
         "h2": {
@@ -152522,7 +152522,7 @@
           "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15"
         },
         "h3": {
-          "h3_text": "1:16383;7:100;GREASE",
+          "h3_text": "1:16383;7:100;GREASE|m,s,a,p",
           "http3": "1:16383;7:100;GREASE|m,s,a,p",
           "ja4": "q13d0311h3_55b375c5d22e_f2a83c8e78ae",
           "ja4_r": "q13d0311h3_1301,1302,1303_0005,000a,000d,0012,001b,002b,002d,0033,0039_0403,0804,0401,0503,0805,0805,0501,0806,0601,0201",
@@ -152558,6 +152558,6 @@
     "firefox": 342,
     "safari": 6
   },
-  "generated_at": "2026-12-02T02:38:17Z",
+  "generated_at": "2026-12-02T04:56:44Z",
   "schema": 1
 }
