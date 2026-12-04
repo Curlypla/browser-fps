@@ -153313,7 +153313,7 @@
         "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15"
       },
       "27.2": {
-        "captured_at": "47075473780",
+        "captured_at": "47375067157",
         "engine": "webkit",
         "errors": [],
         "h2": {
@@ -153446,6 +153446,6 @@
     "firefox": 343,
     "safari": 6
   },
-  "generated_at": "2026-12-04T07:58:50Z",
+  "generated_at": "2026-12-04T16:23:05Z",
   "schema": 1
 }
