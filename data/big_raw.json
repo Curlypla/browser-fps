@@ -1015019,7 +1015019,7 @@
           "http3": [
             {
               "id": 4,
-              "length": 22,
+              "length": 18,
               "name": "SETTINGS",
               "settings": [
                 {
@@ -1015033,9 +1015033,9 @@
                   "value": 100
                 },
                 {
-                  "id": 118649860073,
+                  "id": 84159862124,
                   "name": "GREASE",
-                  "value": 2348041808
+                  "value": 33405648
                 }
               ],
               "stream_id": 2
@@ -1015065,12 +1015065,12 @@
           "ja4_r": "q13d0311h3_1301,1302,1303_0005,000a,000d,0012,001b,002b,002d,0033,0039_0403,0804,0401,0503,0805,0805,0501,0806,0601,0201",
           "quic": {
             "0-rtt": false,
-            "conn_creation_time": "2026-12-04 16:22:46.246",
-            "conn_duration": 0.099,
+            "conn_creation_time": "2026-12-05 16:33:51.906",
+            "conn_duration": 0.082,
             "conn_idle_timeout": 5,
-            "conn_packets": 8,
+            "conn_packets": 7,
             "conn_requests": 1,
-            "dcid": "8a06d1f35aded424",
+            "dcid": "b1957855203781b2",
             "dcid_length": 8,
             "initial_packets": [
               {
@@ -1015082,7 +1015082,7 @@
                 "packet_length": 1200,
                 "packet_number": 0,
                 "packet_number_length": 1,
-                "packet_number_raw": "92",
+                "packet_number_raw": "6e",
                 "padding_length": 162,
                 "version": {
                   "id": 1,
@@ -1015098,7 +1015098,7 @@
                 "packet_length": 1200,
                 "packet_number": 1,
                 "packet_number_length": 1,
-                "packet_number_raw": "cf",
+                "packet_number_raw": "5d",
                 "padding_length": 675,
                 "version": {
                   "id": 1,
@@ -1015108,11 +1015108,11 @@
             ],
             "iso_code": "US",
             "mtu_estimate": 1280,
-            "rtt": 93.553152,
+            "rtt": 80.216567,
             "scid": "",
             "scid_length": 0,
-            "src_ip": "13.105.117.108",
-            "src_port": 46593
+            "src_ip": "13.105.117.106",
+            "src_port": 40538
           },
           "tls": {
             "cipher_suite": {
@@ -1015121,7 +1015121,7 @@
             },
             "cipher_suites": [
               {
-                "id": 10794,
+                "id": 31354,
                 "name": "GREASE"
               },
               {
@@ -1015143,7 +1015143,7 @@
             },
             "extensions": [
               {
-                "id": 64250,
+                "id": 60138,
                 "name": "GREASE"
               },
               {
@@ -1015157,7 +1015157,7 @@
                 "data": {
                   "named_group_list": [
                     {
-                      "id": 43690,
+                      "id": 51914,
                       "name": "GREASE"
                     },
                     {
@@ -1015265,7 +1015265,7 @@
                   "client_shares": [
                     {
                       "group": {
-                        "id": 43690,
+                        "id": 51914,
                         "name": "GREASE"
                       },
                       "key_exchange_length": 1
@@ -1015305,7 +1015305,7 @@
                 "data": {
                   "versions": [
                     {
-                      "id": 43690,
+                      "id": 39578,
                       "name": "GREASE"
                     },
                     {
@@ -1015373,7 +1015373,7 @@
                 "name": "compress_certificate"
               },
               {
-                "id": 60138,
+                "id": 19018,
                 "name": "GREASE"
               }
             ],
@@ -1015385,7 +1015385,7 @@
               "id": 4588,
               "name": "X25519MLKEM768"
             },
-            "random": "6c5fe50abdc85e8a69019ba3c8b3d51343b08cbbd9cb2cf3c2cf3999005a5eea",
+            "random": "bcc14fd4c882f52a97dd3ea9fe41166d0b9f216958bc61ece06ebf7c32503a33",
             "selected_version": {
               "id": 772,
               "name": "TLS 1.3"
@@ -1015417,9 +1015417,9 @@
                   "value": 100
                 },
                 {
-                  "id": 48636645924,
+                  "id": 112317639834,
                   "name": "GREASE",
-                  "value": 1749987963
+                  "value": 2849161988
                 }
               ],
               "stream_id": 2
@@ -1015430,8 +1015430,8 @@
           "ja4_r": "q13d0313h3_1301,1302,1303_0005,000a,000d,0012,001b,0029,002a,002b,002d,0033,0039_0403,0804,0401,0503,0805,0805,0501,0806,0601,0201",
           "quic": {
             "0-rtt": false,
-            "conn_creation_time": "2026-12-04 16:22:44.814",
-            "dcid": "67e9fe1f1c0f0397",
+            "conn_creation_time": "2026-12-05 16:33:50.532",
+            "dcid": "f53d69406a67de37",
             "dcid_length": 8,
             "initial_packets": [
               {
@@ -1015716,7 +1015716,7 @@
             },
             "cipher_suites": [
               {
-                "id": 47802,
+                "id": 39578,
                 "name": "GREASE"
               },
               {
@@ -1015734,7 +1015734,7 @@
             ],
             "extensions": [
               {
-                "id": 35466,
+                "id": 64250,
                 "name": "GREASE"
               },
               {
@@ -1015747,7 +1015747,7 @@
               {
                 "data": [
                   {
-                    "id": 64250,
+                    "id": 19018,
                     "name": "GREASE"
                   },
                   {
@@ -1015840,7 +1015840,7 @@
               {
                 "data": [
                   {
-                    "id": 64250,
+                    "id": 19018,
                     "name": "GREASE"
                   },
                   {
@@ -1015879,7 +1015879,7 @@
                 "name": "compress_certificate"
               },
               {
-                "id": 23130,
+                "id": 35466,
                 "name": "GREASE"
               },
               {
@@ -1015887,7 +1015887,7 @@
                 "name": "pre_shared_key"
               }
             ],
-            "random": "f40a77250699183ca94c2512ec8a27ba3a9a5fd5078be84311fc8db389228e8a",
+            "random": "4b75dd069031aaeddc71db4bc4a661fc54a6ab8ff2f8b713a921477880f52744",
             "selected_version": {
               "id": 772,
               "name": "TLS 1.3"
@@ -1017309,6 +1017309,6 @@
       }
     }
   },
-  "generated_at": "2026-12-04T20:54:27Z",
+  "generated_at": "2026-12-05T16:34:11Z",
   "schema": 1
 }
